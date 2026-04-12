@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # EcoTraffic
 
 Route comparison that goes beyond ETA. Compare routes by **travel time**, **congestion**, and **estimated roadside emissions** — so you can make a genuinely informed choice.
@@ -261,3 +262,6 @@ All three are **min-max normalised** across candidate routes before weighting.
 4. **Real emissions model** — collect OBD/GPS data and train a regression model. See `ml/README.md`.
 5. **Heatmap overlay** — use Google Maps `HeatmapLayer` with congestion data per segment.
 6. **User preferences** — let users adjust score weights via a slider UI.
+=======
+# Ecomaps
+>>>>>>> abc9f3ccb32e9a8452807b24a0d361119a2151ee
